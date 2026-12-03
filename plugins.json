@@ -1,19 +1,386 @@
 {
-  "label": { "zh": "敏实插件仓库", "en": "Minth plugins" },
+  "label": {
+    "zh": "敏实插件仓库",
+    "en": "Minth plugins"
+  },
+  "categoryOrder": [
+    "dev",
+    "sheet",
+    "ppt",
+    "doc",
+    "ui",
+    "vision",
+    "efficiency"
+  ],
   "categories": {
-    "tools": { "zh": "工具", "en": "Tools" }
+    "dev": {
+      "zh": "代码开发 / 测试 / 审查",
+      "en": "Code, test & review"
+    },
+    "sheet": {
+      "zh": "Excel / 表格数据",
+      "en": "Excel & tables"
+    },
+    "ppt": {
+      "zh": "PPT / 演示文稿",
+      "en": "Slides"
+    },
+    "doc": {
+      "zh": "Word / PDF 文档",
+      "en": "Word & PDF"
+    },
+    "ui": {
+      "zh": "UI / 前端设计",
+      "en": "UI design"
+    },
+    "vision": {
+      "zh": "视觉增强 / 桌面自动化",
+      "en": "Vision & desktop automation"
+    },
+    "efficiency": {
+      "zh": "效率 / 界面 / 记忆 / 成本",
+      "en": "Productivity"
+    }
   },
   "plugins": [
     {
-      "name": "minth-sample",
-      "owner": "qingyun-sun",
-      "url": "https://github.com/qingyun-sun/minth-market/tree/main/plugins/minth-sample",
-      "category": "tools",
-      "description": {
-        "zh": "示例插件：装上后侧边栏多一个「示例插件」页面，用来验证从仓库安装插件的流程。",
-        "en": "Sample plugin that adds a sidebar page, to check installs from this repository."
+      "name": "@vinvcn/dsh-mattpocock-skills-zh",
+      "title": {
+        "zh": "Matt Pocock 技能中文包",
+        "en": "Matt Pocock skills (Chinese)"
       },
-      "tarball": "https://github.com/qingyun-sun/minth-market/releases/download/minth-sample-v0.1.0/minth-sample-0.1.0.tgz",
+      "owner": "",
+      "url": "https://www.npmjs.com/package/@vinvcn/dsh-mattpocock-skills-zh",
+      "category": "dev",
+      "description": {
+        "zh": "38 个工程实践技能的中文版，输入 /zh- 就能调用。",
+        "en": "38 engineering skills by Matt Pocock, translated to Chinese. Type /zh- to use them."
+      },
+      "npm": "@vinvcn/dsh-mattpocock-skills-zh",
+      "minthVersion": "1.3.3",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "dsh-qa-skills",
+      "title": {
+        "zh": "测试技能包",
+        "en": "QA skills"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/dsh-qa-skills",
+      "category": "dev",
+      "description": {
+        "zh": "10 个测试技能：需求分析、测试策略、用例编写与评审、自动化测试、Bug 分析。",
+        "en": "10 testing skills: requirements, test strategy, test cases, automation and bug analysis."
+      },
+      "npm": "dsh-qa-skills",
+      "minthVersion": "0.6.0",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "@tt-a1i/archify-dsh",
+      "title": {
+        "zh": "Archify 架构图",
+        "en": "Archify"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/@tt-a1i/archify-dsh",
+      "category": "dev",
+      "description": {
+        "zh": "读懂代码库，生成架构图、流程图、时序图和数据流图，输出为一个 HTML 文件。",
+        "en": "Turns a codebase into architecture, workflow, sequence and data-flow diagrams in one HTML file."
+      },
+      "npm": "@tt-a1i/archify-dsh",
+      "minthVersion": "1.2.0",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "@plannotator/dsh",
+      "title": {
+        "zh": "Plannotator 计划批注",
+        "en": "Plannotator"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/@plannotator/dsh",
+      "category": "dev",
+      "description": {
+        "zh": "在可视化界面里批注和评审 AI 的执行计划。需要另外安装 Plannotator 程序。",
+        "en": "Review and annotate the agent's plans in a visual editor. Requires the Plannotator app."
+      },
+      "npm": "@plannotator/dsh",
+      "minthVersion": "0.29.9",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "dsh-mermaid",
+      "title": {
+        "zh": "Mermaid 图表",
+        "en": "Mermaid diagrams"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/dsh-mermaid",
+      "category": "dev",
+      "description": {
+        "zh": "在对话里直接显示 Mermaid 图表，可在图和代码之间切换。",
+        "en": "Renders Mermaid diagrams in the conversation, with a toggle between diagram and code."
+      },
+      "npm": "dsh-mermaid",
+      "minthVersion": "0.5.3",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "@liustack/pptwise",
+      "title": {
+        "zh": "PPTwise 可编辑幻灯片",
+        "en": "PPTwise"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/@liustack/pptwise",
+      "category": "ppt",
+      "description": {
+        "zh": "生成可以在 PowerPoint 里继续编辑的 PPTX 文件。",
+        "en": "Creates PPTX decks that stay editable in PowerPoint."
+      },
+      "npm": "@liustack/pptwise",
+      "minthVersion": "0.49.0",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "gongwen-skill",
+      "title": {
+        "zh": "公文助手",
+        "en": "Official documents (GB/T 9704)"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/gongwen-skill",
+      "category": "doc",
+      "description": {
+        "zh": "按 GB/T 9704 国标检查、修复和优化中文公文，也能套模板生成。",
+        "en": "Checks, fixes and drafts Chinese official documents to the GB/T 9704 standard."
+      },
+      "npm": "gongwen-skill",
+      "minthVersion": "2.26.1",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "dsh-docx-from-images",
+      "title": {
+        "zh": "截图转 Word",
+        "en": "Screenshots to Word"
+      },
+      "owner": "wjx-ai",
+      "url": "https://github.com/qingyun-sun/minth-market/tree/main/plugins/dsh-docx-from-images",
+      "category": "doc",
+      "description": {
+        "zh": "把截图里的内容排版成 Word 文档，支持裁剪和识别文字。",
+        "en": "Lays out the content of screenshots as a Word document, with cropping and OCR."
+      },
+      "tarball": "https://github.com/qingyun-sun/minth-market/releases/download/dsh-docx-from-images-v0.4.0/dsh-docx-from-images-0.4.0.tgz",
+      "minthVersion": "0.4.0",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "dsh-formula-editor",
+      "title": {
+        "zh": "公式编辑器",
+        "en": "Formula editor"
+      },
+      "owner": "YaoZhang0224",
+      "url": "https://github.com/qingyun-sun/minth-market/tree/main/plugins/dsh-formula-editor",
+      "category": "doc",
+      "description": {
+        "zh": "图片转 LaTeX，Word 风格的符号面板，可导出 Word 原生公式。",
+        "en": "Image to LaTeX, a Word-style symbol panel, and export to native Word equations."
+      },
+      "tarball": "https://github.com/qingyun-sun/minth-market/releases/download/dsh-formula-editor-v1.1.2/dsh-formula-editor-1.1.2.tgz",
+      "minthVersion": "1.1.2",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "dsh-redline",
+      "title": {
+        "zh": "Redline 界面批注",
+        "en": "Redline"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/dsh-redline",
+      "category": "ui",
+      "description": {
+        "zh": "在网页上点选任意元素做批注、实时改样式，再把截图和说明交给 AI。",
+        "en": "Click any element on a web page to annotate it or tweak its CSS, then hand the notes to the agent."
+      },
+      "npm": "dsh-redline",
+      "minthVersion": "1.11.0",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "@maxwell-feng/dsh-windows-ocr",
+      "title": {
+        "zh": "Windows 本机识字",
+        "en": "Windows OCR"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/@maxwell-feng/dsh-windows-ocr",
+      "category": "vision",
+      "description": {
+        "zh": "用 Windows 自带的文字识别读图片，图片不离开这台电脑。",
+        "en": "Reads text in images with the OCR built into Windows. Images never leave this computer."
+      },
+      "npm": "@maxwell-feng/dsh-windows-ocr",
+      "minthVersion": "0.3.0",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "@maxwell-feng/dsh-tesseract-ocr",
+      "title": {
+        "zh": "Tesseract 本机识字",
+        "en": "Tesseract OCR"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/@maxwell-feng/dsh-tesseract-ocr",
+      "category": "vision",
+      "description": {
+        "zh": "用本机的 Tesseract 识别图片文字，只把识别结果交给 AI。",
+        "en": "Reads text in images with a local Tesseract. Only the recognized text goes to the agent."
+      },
+      "npm": "@maxwell-feng/dsh-tesseract-ocr",
+      "minthVersion": "0.3.0",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "dsh-ocr-local",
+      "title": {
+        "zh": "离线识字（PP-OCR）",
+        "en": "Offline OCR (PP-OCR)"
+      },
+      "owner": "grelvan",
+      "url": "https://github.com/qingyun-sun/minth-market/tree/main/plugins/dsh-ocr-local",
+      "category": "vision",
+      "description": {
+        "zh": "完全离线的文字识别，基于 PP-OCRv5。",
+        "en": "Fully offline text recognition based on PP-OCRv5."
+      },
+      "tarball": "https://github.com/qingyun-sun/minth-market/releases/download/dsh-ocr-local-v0.5.1/dsh-ocr-local-0.5.1.tgz",
+      "minthVersion": "0.5.1",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "dsh-windows-mcp",
+      "title": {
+        "zh": "Windows 桌面自动化",
+        "en": "Windows automation"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/dsh-windows-mcp",
+      "category": "vision",
+      "description": {
+        "zh": "让 AI 截图、点击、输入、读写剪贴板，操作 Windows 桌面。",
+        "en": "Lets the agent take screenshots, click, type and use the clipboard on the Windows desktop."
+      },
+      "npm": "dsh-windows-mcp",
+      "minthVersion": "0.2.15",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "@deepseek-harness-tui/dsh-tui",
+      "title": {
+        "zh": "终端界面",
+        "en": "Terminal UI"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/@deepseek-harness-tui/dsh-tui",
+      "category": "efficiency",
+      "description": {
+        "zh": "Claude Code 风格的命令行交互界面。",
+        "en": "A Claude Code style interactive terminal interface."
+      },
+      "npm": "@deepseek-harness-tui/dsh-tui",
+      "minthVersion": "0.20.2",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "dsh-ops",
+      "title": {
+        "zh": "本机文件与命令工具",
+        "en": "Native file & shell tools"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/dsh-ops",
+      "category": "efficiency",
+      "description": {
+        "zh": "更快的本机文件读写和命令执行工具，支持 PowerShell。",
+        "en": "Faster native tools for files and commands, with PowerShell support."
+      },
+      "npm": "dsh-ops",
+      "minthVersion": "0.4.4",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "@modusensus/dsh-mneme",
+      "title": {
+        "zh": "跨会话记忆",
+        "en": "Mneme memory"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/@modusensus/dsh-mneme",
+      "category": "efficiency",
+      "description": {
+        "zh": "在本机保存跨会话的记忆，自动整理，附带网页面板。",
+        "en": "Keeps memory across conversations on this computer, tidies it up, and adds a web panel."
+      },
+      "npm": "@modusensus/dsh-mneme",
+      "minthVersion": "0.18.0",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "billion-context",
+      "title": {
+        "zh": "上下文压缩",
+        "en": "Billion Context"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/billion-context",
+      "category": "efficiency",
+      "description": {
+        "zh": "压缩对话上下文，节省 token，支撑更长的单个会话。",
+        "en": "Compresses conversation context to save tokens and support longer sessions."
+      },
+      "npm": "billion-context",
+      "minthVersion": "0.1.218",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "dsh-plugin-guide",
+      "title": {
+        "zh": "插件开发指南",
+        "en": "Plugin guide"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/dsh-plugin-guide",
+      "category": "efficiency",
+      "description": {
+        "zh": "DSH 官方文档、插件入门和常见问题，按需作为技能加载。",
+        "en": "DSH docs, a plugin primer and common pitfalls, loaded as skills when needed."
+      },
+      "npm": "dsh-plugin-guide",
+      "minthVersion": "0.4.0",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "dsh-config-manager",
+      "title": {
+        "zh": "配置备份与迁移",
+        "en": "Config manager"
+      },
+      "owner": "",
+      "url": "https://www.npmjs.com/package/dsh-config-manager",
+      "category": "efficiency",
+      "description": {
+        "zh": "备份、导出、导入和迁移助手的配置。",
+        "en": "Back up, export, import and migrate the assistant's settings."
+      },
+      "npm": "dsh-config-manager",
+      "minthVersion": "0.13.0",
       "added": "2026-12-03"
     }
   ]
