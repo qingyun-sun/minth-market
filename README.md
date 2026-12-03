@@ -13,8 +13,9 @@ plugins/<包名>/            从 GitHub 源码转存的插件（原样，附原�
 Releases                  转存插件的安装包 <包名>-<版本>.tgz
 ```
 
-助手通过 jsDelivr 读目录：`https://fastly.jsdelivr.net/gh/qingyun-sun/minth-market@main/plugins.json`
-（公司网络访问不了 raw.githubusercontent.com，但能访问 jsDelivr 和 GitHub Release 下载）。
+助手读的是固定 Release 里的目录：`https://github.com/qingyun-sun/minth-market/releases/download/catalog/plugins.json`。
+每次把 `plugins.json` 推到 `main`，GitHub Actions（`.github/workflows/catalog.yml`）会自动把它更新到这个 Release，一分钟内生效。
+（公司网络访问不了 raw.githubusercontent.com；jsDelivr 对分支最长缓存 12 小时，所以不用它。）
 
 ## 插件从哪里下载
 
@@ -41,5 +42,4 @@ Releases                  转存插件的安装包 <包名>-<版本>.tgz
 2. 只上架不会把公司数据发到外部服务的插件。
 3. npm 包：在 `plugins.json` 加一条，写 `npm` 和测过的 `minthVersion`。
 4. GitHub 源码插件：把仓库打包（`npm pack`），源码放到 `plugins/<包名>/`，在 Release 里新建标签 `<包名>-v<版本>` 并上传 `.tgz`，条目写 `tarball`。
-5. 推送到 `main`，再打开下面的地址刷新 jsDelivr 缓存（不刷新的话最多要等十几个小时）：
-   `https://purge.jsdelivr.net/gh/qingyun-sun/minth-market@main/plugins.json`
+5. 推送到 `main`，在仓库的 Actions 页面确认「publish catalog」运行成功。
