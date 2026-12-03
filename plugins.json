@@ -58,7 +58,16 @@
       },
       "npm": "@vinvcn/dsh-mattpocock-skills-zh",
       "minthVersion": "1.3.3",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#2f6fed",
+        "paths": [
+          "M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z",
+          "M4 20a2 2 0 0 0 2 2h13v-4",
+          "M9 8h6",
+          "M9 11h4"
+        ]
+      }
     },
     {
       "name": "dsh-qa-skills",
@@ -75,7 +84,18 @@
       },
       "npm": "dsh-qa-skills",
       "minthVersion": "0.6.0",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#12b886",
+        "paths": [
+          "M10 6h10",
+          "M10 12h10",
+          "M10 18h10",
+          "M4 6l1.5 1.5L8 5",
+          "M4 12l1.5 1.5L8 11",
+          "M4 18l1.5 1.5L8 17"
+        ]
+      }
     },
     {
       "name": "@tt-a1i/archify-dsh",
@@ -92,7 +112,17 @@
       },
       "npm": "@tt-a1i/archify-dsh",
       "minthVersion": "1.2.0",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#7048e8",
+        "paths": [
+          "M3 3h7v6H3z",
+          "M14 3h7v6h-7z",
+          "M8.5 15h7v6h-7z",
+          "M6.5 9v3h11V9",
+          "M12 12v3"
+        ]
+      }
     },
     {
       "name": "@plannotator/dsh",
@@ -109,7 +139,16 @@
       },
       "npm": "@plannotator/dsh",
       "minthVersion": "0.29.9",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#f08c00",
+        "paths": [
+          "M9 3h6v3H9z",
+          "M15 4.5h2a2 2 0 0 1 2 2V10",
+          "M9 4.5H7a2 2 0 0 0-2 2V19a2 2 0 0 0 2 2h4",
+          "M14 20.5l6.2-6.2a1.6 1.6 0 0 0-2.2-2.2L11.8 18.3V20.5z"
+        ]
+      }
     },
     {
       "name": "dsh-mermaid",
@@ -126,7 +165,15 @@
       },
       "npm": "dsh-mermaid",
       "minthVersion": "0.5.3",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#e64980",
+        "paths": [
+          "M4 3h7v5H4z",
+          "M13 16h7v5h-7z",
+          "M7.5 8v4a2 2 0 0 0 2 2H16v2"
+        ]
+      }
     },
     {
       "name": "@liustack/pptwise",
@@ -143,7 +190,17 @@
       },
       "npm": "@liustack/pptwise",
       "minthVersion": "0.49.0",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#e8590c",
+        "paths": [
+          "M3 4h18",
+          "M4.5 4v11h15V4",
+          "M12 15v5",
+          "M8 20h8",
+          "M8 11.5l3-3 2 2 3.5-3.5"
+        ]
+      }
     },
     {
       "name": "gongwen-skill",
@@ -160,7 +217,17 @@
       },
       "npm": "gongwen-skill",
       "minthVersion": "2.26.1",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#c92a2a",
+        "paths": [
+          "M6 2h9l4 4v16H6z",
+          "M15 2v4h4",
+          "M9 9h7",
+          "M9 12h7",
+          "M12.5 15.5a2 2 0 1 0 0 4a2 2 0 1 0 0-4z"
+        ]
+      }
     },
     {
       "name": "dsh-docx-from-images",
@@ -177,7 +244,16 @@
       },
       "tarball": "https://github.com/qingyun-sun/minth-market/releases/download/dsh-docx-from-images-v0.4.0/dsh-docx-from-images-0.4.0.tgz",
       "minthVersion": "0.4.0",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#1c7ed6",
+        "paths": [
+          "M2.5 5h10v8h-10z",
+          "M2.5 11l3-3 3 3 1.5-1.5 2.5 2.5",
+          "M14 9l1.6 9 2.4-6.5 2.4 6.5L22 9",
+          "M5 17.5h5"
+        ]
+      }
     },
     {
       "name": "dsh-formula-editor",
@@ -194,7 +270,13 @@
       },
       "tarball": "https://github.com/qingyun-sun/minth-market/releases/download/dsh-formula-editor-v1.1.2/dsh-formula-editor-1.1.2.tgz",
       "minthVersion": "1.1.2",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#5f3dc4",
+        "paths": [
+          "M18 4H6l6.5 8L6 20h12"
+        ]
+      }
     },
     {
       "name": "dsh-redline",
@@ -211,7 +293,14 @@
       },
       "npm": "dsh-redline",
       "minthVersion": "1.11.0",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#e03131",
+        "paths": [
+          "M4.5 4.5l6.5 15.5 2.3-6.7 6.7-2.3z",
+          "M14 14l5.5 5.5"
+        ]
+      }
     },
     {
       "name": "@maxwell-feng/dsh-windows-ocr",
@@ -228,7 +317,19 @@
       },
       "npm": "@maxwell-feng/dsh-windows-ocr",
       "minthVersion": "0.3.0",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#1971c2",
+        "paths": [
+          "M4 8V5a1 1 0 0 1 1-1h3",
+          "M16 4h3a1 1 0 0 1 1 1v3",
+          "M20 16v3a1 1 0 0 1-1 1h-3",
+          "M8 20H5a1 1 0 0 1-1-1v-3",
+          "M8 9h8",
+          "M8 12h8",
+          "M8 15h5"
+        ]
+      }
     },
     {
       "name": "@maxwell-feng/dsh-tesseract-ocr",
@@ -245,7 +346,18 @@
       },
       "npm": "@maxwell-feng/dsh-tesseract-ocr",
       "minthVersion": "0.3.0",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#0b7285",
+        "paths": [
+          "M4 8V5a1 1 0 0 1 1-1h3",
+          "M16 4h3a1 1 0 0 1 1 1v3",
+          "M20 16v3a1 1 0 0 1-1 1h-3",
+          "M8 20H5a1 1 0 0 1-1-1v-3",
+          "M8 8.5h8",
+          "M12 8.5v7.5"
+        ]
+      }
     },
     {
       "name": "dsh-ocr-local",
@@ -262,7 +374,18 @@
       },
       "tarball": "https://github.com/qingyun-sun/minth-market/releases/download/dsh-ocr-local-v0.5.1/dsh-ocr-local-0.5.1.tgz",
       "minthVersion": "0.5.1",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#2b8a3e",
+        "paths": [
+          "M4 8V5a1 1 0 0 1 1-1h3",
+          "M16 4h3a1 1 0 0 1 1 1v3",
+          "M20 16v3a1 1 0 0 1-1 1h-3",
+          "M8 20H5a1 1 0 0 1-1-1v-3",
+          "M9 11V9.5a3 3 0 0 1 6 0V11",
+          "M8 11h8v5H8z"
+        ]
+      }
     },
     {
       "name": "dsh-windows-mcp",
@@ -279,7 +402,16 @@
       },
       "npm": "dsh-windows-mcp",
       "minthVersion": "0.2.15",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#3b5bdb",
+        "paths": [
+          "M3 4h18v12H3z",
+          "M8 20h8",
+          "M12 16v4",
+          "M10 7l5.5 3-2.4.7-1.1 2.3z"
+        ]
+      }
     },
     {
       "name": "@deepseek-harness-tui/dsh-tui",
@@ -296,7 +428,15 @@
       },
       "npm": "@deepseek-harness-tui/dsh-tui",
       "minthVersion": "0.20.2",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#343a40",
+        "paths": [
+          "M3 5h18v14H3z",
+          "M7 10l3 2-3 2",
+          "M12 15h5"
+        ]
+      }
     },
     {
       "name": "dsh-ops",
@@ -313,7 +453,15 @@
       },
       "npm": "dsh-ops",
       "minthVersion": "0.4.4",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#5c940d",
+        "paths": [
+          "M3 6h6l2 2h10v11H3z",
+          "M8 12l2 1.5L8 15",
+          "M12 15.5h4"
+        ]
+      }
     },
     {
       "name": "@modusensus/dsh-mneme",
@@ -330,7 +478,15 @@
       },
       "npm": "@modusensus/dsh-mneme",
       "minthVersion": "0.18.0",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#9c36b5",
+        "paths": [
+          "M12 3c4.4 0 8 1.3 8 3s-3.6 3-8 3-8-1.3-8-3 3.6-3 8-3z",
+          "M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6",
+          "M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"
+        ]
+      }
     },
     {
       "name": "billion-context",
@@ -347,7 +503,20 @@
       },
       "npm": "billion-context",
       "minthVersion": "0.1.218",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#0c8599",
+        "paths": [
+          "M4 4l5 5",
+          "M9 5v4H5",
+          "M20 20l-5-5",
+          "M15 19v-4h4",
+          "M20 4l-5 5",
+          "M15 5v4h4",
+          "M4 20l5-5",
+          "M5 15h4v4"
+        ]
+      }
     },
     {
       "name": "dsh-plugin-guide",
@@ -364,7 +533,15 @@
       },
       "npm": "dsh-plugin-guide",
       "minthVersion": "0.4.0",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#1098ad",
+        "paths": [
+          "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18z",
+          "M9.5 9.2a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8v.6",
+          "M12 17h.01"
+        ]
+      }
     },
     {
       "name": "dsh-config-manager",
@@ -381,7 +558,534 @@
       },
       "npm": "dsh-config-manager",
       "minthVersion": "0.13.0",
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "icon": {
+        "bg": "#4263eb",
+        "paths": [
+          "M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9.5a4 4 0 0 1-1 8.5",
+          "M12 12v8",
+          "M9 15l3-3 3 3"
+        ]
+      }
+    }
+  ],
+  "skills": [
+    {
+      "name": "tdd",
+      "title": {
+        "zh": "测试驱动开发",
+        "en": "Test-driven development"
+      },
+      "description": {
+        "zh": "先写测试再写代码的完整工作流：红、绿、重构。",
+        "en": "The full test-first workflow: red, green, refactor."
+      },
+      "category": "dev",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/tdd-20261203.zip",
+      "sha256": "1545951ab1afbf6a178feb5372a63899d82bbc729ff247e8fbf1f9ee83dc459b",
+      "upstream": "https://github.com/mattpocock/skills",
+      "size": 4793,
+      "icon": {
+        "bg": "#2b8a3e",
+        "paths": [
+          "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18z",
+          "M8 12.2l2.8 2.8L16 9.5"
+        ]
+      }
+    },
+    {
+      "name": "codebase-design",
+      "title": {
+        "zh": "代码库结构设计",
+        "en": "Codebase design"
+      },
+      "description": {
+        "zh": "规划模块划分和代码库结构，让代码好改、好测。",
+        "en": "Plan modules and codebase structure so code stays easy to change and test."
+      },
+      "category": "dev",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/codebase-design-20261203.zip",
+      "sha256": "d8b96145ebd649e7cae0f4b5b73e8e0e7b84094bc9c494a2ba088c2c319367e1",
+      "upstream": "https://github.com/mattpocock/skills",
+      "size": 6437,
+      "icon": {
+        "bg": "#5f3dc4",
+        "paths": [
+          "M12 3l9 5-9 5-9-5z",
+          "M3 13l9 5 9-5",
+          "M3 17l9 5 9-5"
+        ]
+      }
+    },
+    {
+      "name": "code-review",
+      "title": {
+        "zh": "代码审查",
+        "en": "Code review"
+      },
+      "description": {
+        "zh": "按步骤审查一次改动，找出问题并给出修改建议。",
+        "en": "Review a change step by step and point out problems with fixes."
+      },
+      "category": "dev",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/code-review-20261203.zip",
+      "sha256": "1679e0bc59fc068ca9f4aec65b958fadd6b7a95d313273df943c64344bd305aa",
+      "upstream": "https://github.com/mattpocock/skills",
+      "size": 4186,
+      "icon": {
+        "bg": "#1971c2",
+        "paths": [
+          "M10.5 3a7.5 7.5 0 1 0 0 15a7.5 7.5 0 0 0 0-15z",
+          "M16 16l5 5",
+          "M8.5 8.5L6.5 10.5l2 2",
+          "M12.5 8.5l2 2-2 2"
+        ]
+      }
+    },
+    {
+      "name": "code-review-and-quality",
+      "title": {
+        "zh": "代码质量清单",
+        "en": "Code quality checklist"
+      },
+      "description": {
+        "zh": "用一份质量清单逐项检查可读性、正确性、安全和性能。",
+        "en": "Check readability, correctness, security and performance against a checklist."
+      },
+      "category": "dev",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/code-review-and-quality-20261203.zip",
+      "sha256": "ecb91133849592f85115eb4fb7d2298136cf5501614f6bd8fb71d44e26379192",
+      "upstream": "https://github.com/addyosmani/agent-skills",
+      "size": 24977,
+      "icon": {
+        "bg": "#0b7285",
+        "paths": [
+          "M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z",
+          "M8.5 12l2.5 2.5L15.5 10"
+        ]
+      }
+    },
+    {
+      "name": "requesting-code-review",
+      "title": {
+        "zh": "发起代码审查",
+        "en": "Requesting code review"
+      },
+      "description": {
+        "zh": "完成工作后按规范发起审查，说明改了什么、怎么验证。",
+        "en": "Ask for review the right way: what changed and how it was verified."
+      },
+      "category": "dev",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/requesting-code-review-20261203.zip",
+      "sha256": "b26a0c1ead6a7c5f886fd87cbf38b11ac0513beb69ab56e9be4ba9452780eea1",
+      "upstream": "https://github.com/obra/superpowers",
+      "size": 5353,
+      "icon": {
+        "bg": "#3b5bdb",
+        "paths": [
+          "M21 3L3 10.5l7 2.5 2.5 7z",
+          "M21 3L10 13"
+        ]
+      }
+    },
+    {
+      "name": "receiving-code-review",
+      "title": {
+        "zh": "处理审查意见",
+        "en": "Receiving code review"
+      },
+      "description": {
+        "zh": "收到审查意见时先核实再修改，不盲目照做。",
+        "en": "Verify review feedback before acting on it instead of following it blindly."
+      },
+      "category": "dev",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/receiving-code-review-20261203.zip",
+      "sha256": "2bfd994f893c6e5475ec57a1a4b0997cfe4ff4f09d4125c4f92914a176b39926",
+      "upstream": "https://github.com/obra/superpowers",
+      "size": 3613,
+      "icon": {
+        "bg": "#f08c00",
+        "paths": [
+          "M3 13l3-9h12l3 9",
+          "M3 13v7h18v-7",
+          "M3 13h5l1.5 3h5L16 13h5"
+        ]
+      }
+    },
+    {
+      "name": "xlsx",
+      "title": {
+        "zh": "Excel 表格（Anthropic）",
+        "en": "Excel (Anthropic)"
+      },
+      "description": {
+        "zh": "创建和编辑 Excel：公式、格式、图表，办公场景首选。",
+        "en": "Create and edit Excel files with formulas, formatting and charts."
+      },
+      "category": "sheet",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/xlsx-20261203.zip",
+      "sha256": "ee1c7b85330bc0b48fa6094f9de3f8144c2d983ca473debf4473703b8a0ef906",
+      "upstream": "https://github.com/anthropics/skills",
+      "size": 173281,
+      "icon": {
+        "bg": "#2b8a3e",
+        "paths": [
+          "M3 4h18v16H3z",
+          "M3 9.5h18",
+          "M3 15h18",
+          "M9 4v16"
+        ]
+      }
+    },
+    {
+      "name": "xlsx-manipulation",
+      "title": {
+        "zh": "Excel 批量处理",
+        "en": "Excel manipulation"
+      },
+      "description": {
+        "zh": "用程序读写和批量修改 Excel 文件。",
+        "en": "Read, write and batch-edit Excel files programmatically."
+      },
+      "category": "sheet",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/xlsx-manipulation-20261203.zip",
+      "sha256": "61709681dc572db9a0510c41b163f72d1495aebda83c4474ffaa4ad1850b9c3f",
+      "upstream": "https://github.com/claude-office-skills/skills",
+      "size": 5071,
+      "icon": {
+        "bg": "#37b24d",
+        "paths": [
+          "M3 4h18v9",
+          "M3 4v16h9",
+          "M3 9.5h18",
+          "M9 4v16",
+          "M14.5 21l6.3-6.3a1.5 1.5 0 0 0-2.1-2.1L12.4 18.9V21z"
+        ]
+      }
+    },
+    {
+      "name": "data-analysis",
+      "title": {
+        "zh": "表格数据分析",
+        "en": "Data analysis"
+      },
+      "description": {
+        "zh": "对表格数据做统计、汇总和趋势分析，给出结论。",
+        "en": "Summarize and analyze table data and report the findings."
+      },
+      "category": "sheet",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/data-analysis-20261203.zip",
+      "sha256": "a3cd7461efb7fd32ff03c205784c1f54815ae7fde1539ef7e4b11c297d788894",
+      "upstream": "https://github.com/claude-office-skills/skills",
+      "size": 4087,
+      "icon": {
+        "bg": "#1098ad",
+        "paths": [
+          "M4 20V4",
+          "M4 20h16",
+          "M8.5 16v-5",
+          "M12.5 16V8",
+          "M16.5 16v-3"
+        ]
+      }
+    },
+    {
+      "name": "minimax-xlsx",
+      "title": {
+        "zh": "Excel 表格（MiniMax）",
+        "en": "Excel (MiniMax)"
+      },
+      "description": {
+        "zh": "MiniMax 出品的 Excel 生成与编辑技能。",
+        "en": "Excel creation and editing skill by MiniMax."
+      },
+      "category": "sheet",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/minimax-xlsx-20261203.zip",
+      "sha256": "b76040cb317ceb7da633ff61b54683f5de45e8244ab211306c1edeabea8168d0",
+      "upstream": "https://github.com/minimax-ai/skills",
+      "size": 92186,
+      "icon": {
+        "bg": "#5c940d",
+        "paths": [
+          "M3 4h12v16H3z",
+          "M3 9.5h12",
+          "M3 15h12",
+          "M9 4v16",
+          "M19 4l.8 2.2L22 7l-2.2.8L19 10l-.8-2.2L16 7l2.2-.8z"
+        ]
+      }
+    },
+    {
+      "name": "csv-excel-merger",
+      "title": {
+        "zh": "表格合并",
+        "en": "CSV & Excel merger"
+      },
+      "description": {
+        "zh": "把多个 CSV 或 Excel 文件合并成一份，自动对齐列。",
+        "en": "Merge several CSV or Excel files into one, lining up the columns."
+      },
+      "category": "sheet",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/csv-excel-merger-20261203.zip",
+      "sha256": "dbd2151b75fa5441fb4f0008ef336fcbe443bd300b2c56e1c1d8768a0246f44b",
+      "upstream": "https://github.com/onewave-ai/claude-skills",
+      "size": 8672,
+      "icon": {
+        "bg": "#087f5b",
+        "paths": [
+          "M6 3v5c0 3.5 6 4.5 6 8v5",
+          "M18 3v5c0 3.5-6 4.5-6 8",
+          "M9 18l3 3 3-3"
+        ]
+      }
+    },
+    {
+      "name": "pptx",
+      "title": {
+        "zh": "PPT 演示文稿（Anthropic）",
+        "en": "PowerPoint (Anthropic)"
+      },
+      "description": {
+        "zh": "创建和编辑 PPTX：版式、图文、备注，办公场景首选。",
+        "en": "Create and edit PPTX decks with layouts, images and notes."
+      },
+      "category": "ppt",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/pptx-20261203.zip",
+      "sha256": "8c3409a53c4448af06fa1f22ac8ff6ea56bb51bfe640b3936d874d1d19834a23",
+      "upstream": "https://github.com/anthropics/skills",
+      "size": 186860,
+      "icon": {
+        "bg": "#e8590c",
+        "paths": [
+          "M3 4h18",
+          "M4.5 4v11h15V4",
+          "M12 15v5",
+          "M8 20h8",
+          "M8 11.5l3-3 2 2 3.5-3.5"
+        ]
+      }
+    },
+    {
+      "name": "pptx-nova",
+      "title": {
+        "zh": "PPTX Nova",
+        "en": "PPTX Nova"
+      },
+      "description": {
+        "zh": "社区热门的 PPT 生成技能，主题和版式丰富。",
+        "en": "A popular community deck generator with many themes and layouts."
+      },
+      "category": "ppt",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/pptx-nova-20261203.zip",
+      "sha256": "39f92def5bf5773ee17ffc896cfa62b0c3586bd72d0d689beb131a58875ec971",
+      "upstream": "https://github.com/hustcer/pptx-nova",
+      "size": 15159281,
+      "icon": {
+        "bg": "#d9480f",
+        "paths": [
+          "M3 4h18",
+          "M4.5 4v11h15V4",
+          "M12 15v5",
+          "M8 20h8",
+          "M12 6.8l.9 2.3 2.4.2-1.9 1.5.6 2.4-2-1.3-2 1.3.6-2.4-1.9-1.5 2.4-.2z"
+        ]
+      }
+    },
+    {
+      "name": "pptx-generator",
+      "title": {
+        "zh": "PPT 生成（MiniMax）",
+        "en": "PPT generator (MiniMax)"
+      },
+      "description": {
+        "zh": "MiniMax 出品的 PPT 生成技能，从大纲直接出稿。",
+        "en": "Deck generation by MiniMax, straight from an outline."
+      },
+      "category": "ppt",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/pptx-generator-20261203.zip",
+      "sha256": "4809b25f39b3ff0476c372873c67fa5214da8e210d74573106f308f6be6cfca6",
+      "upstream": "https://github.com/minimax-ai/skills",
+      "size": 25248,
+      "icon": {
+        "bg": "#f76707",
+        "paths": [
+          "M3 4h18",
+          "M4.5 4v11h15V4",
+          "M12 15v5",
+          "M8 20h8",
+          "M13 6.5l-3 4.5h3l-1 3.5 3-4.5h-3z"
+        ]
+      }
+    },
+    {
+      "name": "ppt-generation",
+      "title": {
+        "zh": "PPT 生成流程（DeerFlow）",
+        "en": "PPT workflow (DeerFlow)"
+      },
+      "description": {
+        "zh": "字节 DeerFlow 的 PPT 制作流程：先规划结构，再逐页生成。",
+        "en": "ByteDance DeerFlow's deck workflow: plan the structure, then build each slide."
+      },
+      "category": "ppt",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/ppt-generation-20261203.zip",
+      "sha256": "8e1ca526e50a5dbcf233aa0b1b8b2d0ce5edf6e055cd5ea80952ae1250239c25",
+      "upstream": "https://github.com/bytedance/deer-flow",
+      "size": 12170,
+      "icon": {
+        "bg": "#c2255c",
+        "paths": [
+          "M3 4h18",
+          "M4.5 4v11h15V4",
+          "M12 15v5",
+          "M8 20h8",
+          "M7.5 9.5h3v3h-3z",
+          "M13.5 9.5h3v3h-3z",
+          "M10.5 11h3"
+        ]
+      }
+    },
+    {
+      "name": "docx",
+      "title": {
+        "zh": "Word 文档（Anthropic）",
+        "en": "Word (Anthropic)"
+      },
+      "description": {
+        "zh": "创建和编辑 Word 文档，支持修订和批注。",
+        "en": "Create and edit Word documents, including tracked changes and comments."
+      },
+      "category": "doc",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/docx-20261203.zip",
+      "sha256": "013ac3ad053a83983022ebc22179edeebc3270acc22d57f798ab8b19fcb42403",
+      "upstream": "https://github.com/anthropics/skills",
+      "size": 173391,
+      "icon": {
+        "bg": "#1c7ed6",
+        "paths": [
+          "M6 2h9l4 4v16H6z",
+          "M15 2v4h4",
+          "M9 11h7",
+          "M9 14.5h7",
+          "M9 18h4"
+        ]
+      }
+    },
+    {
+      "name": "pdf",
+      "title": {
+        "zh": "PDF 处理（Anthropic）",
+        "en": "PDF (Anthropic)"
+      },
+      "description": {
+        "zh": "提取 PDF 文字和表格、填写表单、生成 PDF。",
+        "en": "Extract text and tables, fill in forms, and create PDFs."
+      },
+      "category": "doc",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/pdf-20261203.zip",
+      "sha256": "9a29bff6c6d06009152e3868a14846206c67a3792194979934232bad533e5e51",
+      "upstream": "https://github.com/anthropics/skills",
+      "size": 24955,
+      "icon": {
+        "bg": "#c92a2a",
+        "paths": [
+          "M6 2h9l4 4v16H6z",
+          "M15 2v4h4",
+          "M8.5 12.5h8v5h-8z"
+        ]
+      }
+    },
+    {
+      "name": "frontend-design",
+      "title": {
+        "zh": "前端设计（Anthropic）",
+        "en": "Frontend design (Anthropic)"
+      },
+      "description": {
+        "zh": "做出有设计感的生产级前端界面，避免千篇一律的 AI 风格。",
+        "en": "Production-grade interfaces with real design, not generic AI looks."
+      },
+      "category": "ui",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/frontend-design-20261203.zip",
+      "sha256": "624aee34f7183f578a50bc6cc75abf5ec3bf1fb9ce0a91a12ad9ab617f2ee354",
+      "upstream": "https://github.com/anthropics/skills",
+      "size": 8090,
+      "icon": {
+        "bg": "#e64980",
+        "paths": [
+          "M12 3a9 9 0 0 0 0 18c1 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.6-.4-1 0-.8.7-1.5 1.5-1.5H16a5 5 0 0 0 5-5c0-4.4-4-7.8-9-7.8z",
+          "M7.5 11.5h.01",
+          "M10 7.5h.01",
+          "M15 7.5h.01"
+        ]
+      }
+    },
+    {
+      "name": "design-taste-frontend",
+      "title": {
+        "zh": "界面品味提升",
+        "en": "Design taste"
+      },
+      "description": {
+        "zh": "附带大量背景、组件和动效素材，提升界面的视觉品味。",
+        "en": "Raises the visual quality of interfaces, with many backgrounds, components and effects."
+      },
+      "category": "ui",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/design-taste-frontend-20261203.zip",
+      "sha256": "d2d69e57e359cd326a58abdefef9d490257e6752f98bd0581d2a632e2699608b",
+      "upstream": "https://github.com/Leonxlnx/taste-skill",
+      "size": 30215607,
+      "icon": {
+        "bg": "#9c36b5",
+        "paths": [
+          "M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z",
+          "M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"
+        ]
+      }
+    },
+    {
+      "name": "impeccable",
+      "title": {
+        "zh": "界面精修",
+        "en": "Impeccable"
+      },
+      "description": {
+        "zh": "逐项打磨界面细节：间距、排版、配色和交互。",
+        "en": "Polish interface details: spacing, typography, color and interaction."
+      },
+      "category": "ui",
+      "version": "20261203",
+      "zip": "https://github.com/qingyun-sun/minth-market/releases/download/skills/impeccable-20261203.zip",
+      "sha256": "dbdd852d09d08169ddd243fa54f35759cc79a15b4eaab2f3c9ee994e836b51d2",
+      "upstream": "https://github.com/pbakaus/impeccable",
+      "size": 905425,
+      "icon": {
+        "bg": "#7048e8",
+        "paths": [
+          "M4 20l9.5-9.5",
+          "M15 4l1 2.5L18.5 7.5 16 8.5 15 11l-1-2.5L11.5 7.5 14 6.5z",
+          "M19.5 12.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z"
+        ]
+      }
     }
   ]
 }

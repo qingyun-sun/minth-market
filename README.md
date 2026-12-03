@@ -2,7 +2,7 @@
 
 敏实集团 AI 助手的插件仓库。助手侧边栏「插件市场」只读这个仓库的 `plugins.json`，不连 dsh-market 的公共目录。
 
-- 技能（skill）不放这里，走助手现有的「公司技能」，由公司服务端发布。
+- 技能：plugins.json 的 skills 列表，安装包在 Release「skills」里，市场「技能」页一键安装到员工本机。公司服务端发布的「公司技能」照常同步。
 - 员工自己的插件和技能，在助手侧边栏的「本地上传」里上传，只保存在本机。
 
 ## 目录结构
@@ -43,3 +43,17 @@ Releases                  转存插件的安装包 <包名>-<版本>.tgz
 3. npm 包：在 `plugins.json` 加一条，写 `npm` 和测过的 `minthVersion`。
 4. GitHub 源码插件：把仓库打包（`npm pack`），源码放到 `plugins/<包名>/`，在 Release 里新建标签 `<包名>-v<版本>` 并上传 `.tgz`，条目写 `tarball`。
 5. 推送到 `main`，在仓库的 Actions 页面确认「publish catalog」运行成功。
+
+## 技能条目
+
+| 字段 | 说明 |
+|---|---|
+| name | 技能名，必须和 SKILL.md 的 name 一致 |
+| title / description | 中英两版 |
+| category | 分类 id |
+| zip | Release「skills」里的 zip 地址，只能是本仓库的 Release |
+| sha256 | zip 的 SHA-256，助手下载后校验，不一致就拒绝安装 |
+| version / upstream | 版本和上游仓库 |
+| icon | 图标：bg 背景色和 paths（24x24 的 SVG 路径，白色线条）；插件条目同样可以写 |
+
+上架技能：把技能文件夹打成 zip（SKILL.md 在最外层，没有许可证文件的要附上上游 LICENSE），上传到 Release「skills」，文件名带版本号，再在 skills 里加一条。只上架不会把公司数据发到外部服务的技能。
