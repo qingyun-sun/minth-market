@@ -572,10 +572,6 @@
   "skills": [
     {
       "name": "tdd",
-      "title": {
-        "zh": "测试驱动开发",
-        "en": "Test-driven development"
-      },
       "description": {
         "zh": "先写测试再写代码的完整工作流：红、绿、重构。",
         "en": "The full test-first workflow: red, green, refactor."
@@ -596,10 +592,6 @@
     },
     {
       "name": "codebase-design",
-      "title": {
-        "zh": "代码库结构设计",
-        "en": "Codebase design"
-      },
       "description": {
         "zh": "规划模块划分和代码库结构，让代码好改、好测。",
         "en": "Plan modules and codebase structure so code stays easy to change and test."
@@ -621,10 +613,6 @@
     },
     {
       "name": "code-review",
-      "title": {
-        "zh": "代码审查",
-        "en": "Code review"
-      },
       "description": {
         "zh": "按步骤审查一次改动，找出问题并给出修改建议。",
         "en": "Review a change step by step and point out problems with fixes."
@@ -647,10 +635,6 @@
     },
     {
       "name": "code-review-and-quality",
-      "title": {
-        "zh": "代码质量清单",
-        "en": "Code quality checklist"
-      },
       "description": {
         "zh": "用一份质量清单逐项检查可读性、正确性、安全和性能。",
         "en": "Check readability, correctness, security and performance against a checklist."
@@ -671,10 +655,6 @@
     },
     {
       "name": "requesting-code-review",
-      "title": {
-        "zh": "发起代码审查",
-        "en": "Requesting code review"
-      },
       "description": {
         "zh": "完成工作后按规范发起审查，说明改了什么、怎么验证。",
         "en": "Ask for review the right way: what changed and how it was verified."
@@ -695,10 +675,6 @@
     },
     {
       "name": "receiving-code-review",
-      "title": {
-        "zh": "处理审查意见",
-        "en": "Receiving code review"
-      },
       "description": {
         "zh": "收到审查意见时先核实再修改，不盲目照做。",
         "en": "Verify review feedback before acting on it instead of following it blindly."
@@ -720,10 +696,6 @@
     },
     {
       "name": "xlsx",
-      "title": {
-        "zh": "Excel 表格（Anthropic）",
-        "en": "Excel (Anthropic)"
-      },
       "description": {
         "zh": "创建和编辑 Excel：公式、格式、图表，办公场景首选。",
         "en": "Create and edit Excel files with formulas, formatting and charts."
@@ -746,10 +718,6 @@
     },
     {
       "name": "xlsx-manipulation",
-      "title": {
-        "zh": "Excel 批量处理",
-        "en": "Excel manipulation"
-      },
       "description": {
         "zh": "用程序读写和批量修改 Excel 文件。",
         "en": "Read, write and batch-edit Excel files programmatically."
@@ -773,10 +741,6 @@
     },
     {
       "name": "data-analysis",
-      "title": {
-        "zh": "表格数据分析",
-        "en": "Data analysis"
-      },
       "description": {
         "zh": "对表格数据做统计、汇总和趋势分析，给出结论。",
         "en": "Summarize and analyze table data and report the findings."
@@ -800,10 +764,6 @@
     },
     {
       "name": "minimax-xlsx",
-      "title": {
-        "zh": "Excel 表格（MiniMax）",
-        "en": "Excel (MiniMax)"
-      },
       "description": {
         "zh": "MiniMax 出品的 Excel 生成与编辑技能。",
         "en": "Excel creation and editing skill by MiniMax."
@@ -827,10 +787,6 @@
     },
     {
       "name": "csv-excel-merger",
-      "title": {
-        "zh": "表格合并",
-        "en": "CSV & Excel merger"
-      },
       "description": {
         "zh": "把多个 CSV 或 Excel 文件合并成一份，自动对齐列。",
         "en": "Merge several CSV or Excel files into one, lining up the columns."
@@ -852,10 +808,6 @@
     },
     {
       "name": "pptx",
-      "title": {
-        "zh": "PPT 演示文稿（Anthropic）",
-        "en": "PowerPoint (Anthropic)"
-      },
       "description": {
         "zh": "创建和编辑 PPTX：版式、图文、备注，办公场景首选。",
         "en": "Create and edit PPTX decks with layouts, images and notes."
@@ -879,10 +831,6 @@
     },
     {
       "name": "pptx-nova",
-      "title": {
-        "zh": "PPTX Nova",
-        "en": "PPTX Nova"
-      },
       "description": {
         "zh": "社区热门的 PPT 生成技能，主题和版式丰富。",
         "en": "A popular community deck generator with many themes and layouts."
@@ -906,10 +854,6 @@
     },
     {
       "name": "pptx-generator",
-      "title": {
-        "zh": "PPT 生成（MiniMax）",
-        "en": "PPT generator (MiniMax)"
-      },
       "description": {
         "zh": "MiniMax 出品的 PPT 生成技能，从大纲直接出稿。",
         "en": "Deck generation by MiniMax, straight from an outline."
@@ -933,10 +877,6 @@
     },
     {
       "name": "ppt-generation",
-      "title": {
-        "zh": "PPT 生成流程（DeerFlow）",
-        "en": "PPT workflow (DeerFlow)"
-      },
       "description": {
         "zh": "字节 DeerFlow 的 PPT 制作流程：先规划结构，再逐页生成。",
         "en": "ByteDance DeerFlow's deck workflow: plan the structure, then build each slide."
@@ -962,10 +902,6 @@
     },
     {
       "name": "docx",
-      "title": {
-        "zh": "Word 文档（Anthropic）",
-        "en": "Word (Anthropic)"
-      },
       "description": {
         "zh": "创建和编辑 Word 文档，支持修订和批注。",
         "en": "Create and edit Word documents, including tracked changes and comments."
@@ -989,10 +925,6 @@
     },
     {
       "name": "pdf",
-      "title": {
-        "zh": "PDF 处理（Anthropic）",
-        "en": "PDF (Anthropic)"
-      },
       "description": {
         "zh": "提取 PDF 文字和表格、填写表单、生成 PDF。",
         "en": "Extract text and tables, fill in forms, and create PDFs."
@@ -1014,10 +946,6 @@
     },
     {
       "name": "frontend-design",
-      "title": {
-        "zh": "前端设计（Anthropic）",
-        "en": "Frontend design (Anthropic)"
-      },
       "description": {
         "zh": "做出有设计感的生产级前端界面，避免千篇一律的 AI 风格。",
         "en": "Production-grade interfaces with real design, not generic AI looks."
@@ -1040,10 +968,6 @@
     },
     {
       "name": "design-taste-frontend",
-      "title": {
-        "zh": "界面品味提升",
-        "en": "Design taste"
-      },
       "description": {
         "zh": "附带大量背景、组件和动效素材，提升界面的视觉品味。",
         "en": "Raises the visual quality of interfaces, with many backgrounds, components and effects."
@@ -1064,10 +988,6 @@
     },
     {
       "name": "impeccable",
-      "title": {
-        "zh": "界面精修",
-        "en": "Impeccable"
-      },
       "description": {
         "zh": "逐项打磨界面细节：间距、排版、配色和交互。",
         "en": "Polish interface details: spacing, typography, color and interaction."
