@@ -1,0 +1,24 @@
+# Publish plugins.json to the fixed "catalog" release on every push to main.
+# The assistant reads https://github.com/qingyun-sun/minth-market/releases/download/catalog/plugins.json,
+# which is not cached by a CDN, so a pushed change reaches employees within a minute.
+name: publish catalog
+on:
+  push:
+    branches: [main]
+    paths: [plugins.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check plugins.json
+        run: node -e "const j=JSON.parse(require('fs').readFileSync('plugins.json','utf8')); if(!Array.isArray(j.plugins)) throw new Error('plugins.json has no plugins list'); console.log(j.plugins.length + ' plugins')"
+      - name: Upload to the catalog release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view catalog >/dev/null 2>&1 || gh release create catalog --title "插件目录" --notes "助手读取的插件目录，由 GitHub Actions 自动更新，请勿手动修改。" --latest=false
+          gh release upload catalog plugins.json --clobber
